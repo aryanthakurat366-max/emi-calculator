@@ -2,6 +2,9 @@
 
 A small React component that calculates the monthly EMI and total interest for a loan.
 
+- Live demo: https://emi-calculator-three-green.vercel.app/
+- Source code: https://github.com/aryanthakurat366-max/emi-calculator
+
 ## Features
 
 - Inputs for loan amount, annual interest rate and tenure (in months)
